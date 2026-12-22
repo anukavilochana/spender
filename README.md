@@ -1,12 +1,12 @@
 # Spender
 
-**Spender** (by **Skyloop**) is a calm, privacy-first personal finance and expense tracker for Android. Built with Kotlin, Jetpack Compose (Material 3), Room, SQLCipher, and WorkManager — 100% offline with zero tracking and zero accounts.
+**Spender** (by **skyloop**) is a calm, privacy-first personal finance and expense tracker for Android. Built with Kotlin, Jetpack Compose (Material 3), Room, SQLCipher, and WorkManager — 100% offline with zero tracking and zero accounts.
 
 ## Download
 
 Get the latest signed release from [GitHub Releases](https://github.com/anukavilochana/spender/releases/latest):
 
-- **`Spender-v1.0.1-arm64.apk`** (8.2 MB) — Recommended for most modern Android phones (64-bit)
+- **`spender-v1.0.1-arm64.apk`** (8.2 MB) — Recommended for most modern Android phones (64-bit)
 
 *Requires Android 8.0 (API 26) or higher.*
 
@@ -39,5 +39,6 @@ Get the latest signed release from [GitHub Releases](https://github.com/anukavil
 
 ## License
 
-Copyright © 2026 **Skyloop**. All rights reserved.
+Copyright © 2026 **spender**. All rights reserved.
+Devaloped By team **skyloop**.
 *Licensed under the GNU General Public License v3.0 (GPL-3.0)*
