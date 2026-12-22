@@ -40,4 +40,4 @@ Get the latest signed release from [GitHub Releases](https://github.com/anukavil
 ## License
 
 Copyright © 2026 **Skyloop**. All rights reserved.
-*(Note: If you open-source the code under GPL-3.0 or MIT, replace this line with that license.)*
+*Licensed under the GNU General Public License v3.0 (GPL-3.0)*
